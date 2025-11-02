@@ -1,0 +1,66 @@
+# -----------------------------
+# Python environment
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+.env
+.venv/
+env/
+venv/
+*.swp
+*.swo
+
+# -----------------------------
+# Jupyter Notebook
+# -----------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# -----------------------------
+# VS Code
+# -----------------------------
+.vscode/
+*.code-workspace
+
+# -----------------------------
+# Operating System Files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Data Files (raw data)
+# -----------------------------
+Data/*.csv
+Data/*.xlsx
+Data/*.xls
+Data/*.json
+!Data/README.md   # keep readme if inside Data folder
+
+# -----------------------------
+# Reports & Generated Files
+# -----------------------------
+reports/*.pdf
+reports/*.html
+
+# -----------------------------
+# Images & Figures
+# -----------------------------
+images/*.png
+images/*.jpg
+images/*.jpeg
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
+
+# -----------------------------
+# Python virtual environment
+# -----------------------------
+*.egg-info/
+dist/
+build/

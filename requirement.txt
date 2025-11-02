@@ -1,0 +1,31 @@
+### Insight: Sale Price Distribution
+The distribution is highly right-skewed.  
+Most properties are sold between $50,000 and $400,000.  
+A small number of properties are sold for millions (mainly commercial land), creating a long right tail.
+
+### Insight: Price Trend Over the Years
+From 2013 to 2015, average sale prices steadily increased.
+The peak was in 2015.
+In 2016, prices dropped slightly but stayed higher than 2013–2014.
+This indicates a strong market growth between 2013–2015.
+
+
+### Insight: Sale Price by Land Use
+Residential properties (Single Family, Duplex, Triplex, Condo) have mid-range prices.
+Vacant land categories have lower average prices.
+Commercial and industrial land (Parking Lot, Vacant Commercial Land, Light Manufacturing) have very high prices.
+LandUse is a strong predictor of SalePrice.
+
+
+### Insight: Correlation Heatmap
+SalePrice is strongly correlated with:
+- BuildingValue
+- TotalValue
+- LandValue
+Acreage shows moderate correlation.
+Bedrooms, FullBath, and HalfBath have weak correlations due to missing values.
+
+### Insight: Acreage vs SalePrice
+There is no strong linear relationship between acreage and sale price.
+Some properties with small acreage have very high prices (commercial properties).
+Land size alone does not determine price — property type matters more.
